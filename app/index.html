@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealFoundry — checked Black Friday deals</title>
+<meta name="description" content="Black Friday and Cyber Monday deals found and price-checked by the building agent on 2026-11-27, with store link, sale price, usual price and an honest real-deal signal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to deals</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <span class="brand">DealFoundry</span>
+    <span class="tag">Black Friday 2026 · checked by agent · 2026-11-27</span>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>Black Friday deals actually checked</h1>
+  <p class="lede">Every listing below was found and price-checked during the build session, with the store named and the time the page was read. Sort, search and filter with the controls; the deal signal says what evidence backs each price.</p>
+  <form class="controls" id="controls" role="search" autocomplete="off">
+    <label class="fsearch"><span>Search</span><input id="q" type="search" placeholder="product, store or category"></label>
+    <label><span>Category</span><select id="cat"></select></label>
+    <label><span>Store</span><select id="store"></select></label>
+    <label><span>Sort</span><select id="sort">
+      <option value="default">Featured</option>
+      <option value="cut">Biggest cut first</option>
+      <option value="price-asc">Price: low → high</option>
+      <option value="price-desc">Price: high → low</option>
+      <option value="store">Store A → Z</option>
+      <option value="title">Title A → Z</option>
+    </select></label>
+    <label class="fcheck"><input id="alerted-only" type="checkbox"> Alerted-worthy only</label>
+  </form>
+  <p class="status" id="status" role="status">Loading deals…</p>
+  <ul class="deals" id="deals"></ul>
+  <p class="empty" id="empty" hidden>No deals match those controls. Loosen the search or pick another store.</p>
+  <footer class="foot">
+    <p><strong>How the signal works:</strong> <em>Big cut verified</em> = both a sale and a usual price were shown by the source and the implied cut is 40%+; <em>Cut verified</em> = both prices shown, 20–39%; <em>Sale price shown</em> = a sale price was shown but no usual to anchor the cut; <em>Range start</em> = a from-price, no single product's price. A signal never claims a low the sources did not show.</p>
+    <p>Prices and availability move fast; open the store link to confirm before buying. Not affiliated with any store or brand named. Deals list sourced from BlackFriday.com's Black Friday Deals 2026 list as read on 2026-11-27.</p>
+  </footer>
+</main>
+</body>
+</html>
